@@ -1,0 +1,81 @@
+# Adds visitors' guestbook signatures to the README.
+# A visitor opens an issue titled "Guestbook" (via the button in the README);
+# this workflow adds their name + message, thanks them, and closes the issue.
+name: Guestbook
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: guestbook
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    if: startsWith(github.event.issue.title, 'Guestbook')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add signature to README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const issue = context.payload.issue;
+            const user = issue.user.login;
+
+            // Clean the visitor's message: drop the template comment, keep one short plain-text line.
+            let msg = (issue.body || '').replace(/<!--[\s\S]*?-->/g, ' ');
+            msg = msg.replace(/\s+/g, ' ').trim();
+            msg = msg.replace(/https?:\/\/\S+/gi, '').replace(/www\.\S+/gi, '');   // no links
+            msg = msg.replace(/[<>]/g, '');                                          // no HTML
+            msg = msg.replace(/([\\`*_{}\[\]()#+!|~])/g, '\\$1');                   // escape Markdown
+            msg = msg.replace(/@/g, '@\u200b');                                     // no @mentions
+            msg = msg.replace(/\s+/g, ' ').trim();
+            if (msg.length > 120) msg = msg.slice(0, 117).trimEnd() + '…';
+            if (!msg) msg = '👋';
+
+            const date = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Chicago' });
+            const entry = `- [@${user}](https://github.com/${user}): ${msg} <sub>${date}</sub>`;
+
+            const path = 'README.md';
+            const readme = fs.readFileSync(path, 'utf8');
+            const start = '<!--GUESTBOOK:START-->';
+            const end = '<!--GUESTBOOK:END-->';
+            const i = readme.indexOf(start), j = readme.indexOf(end);
+            if (i === -1 || j === -1) { core.setFailed('Guestbook markers not found in README.md'); return; }
+
+            const old = readme.slice(i + start.length, j).split('\n').filter(l => l.startsWith('- '));
+            const entries = [entry, ...old].slice(0, 10);   // newest first, keep 10
+            const updated = readme.slice(0, i + start.length) + '\n' + entries.join('\n') + '\n' + readme.slice(j);
+            fs.writeFileSync(path, updated);
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "guestbook: new signature" || exit 0
+          git pull --rebase
+          git push
+
+      - name: Thank and close
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: context.payload.issue.number,
+              body: 'Thanks for signing my guestbook! 🙌 Your message is now on my profile.'
+            });
+            await github.rest.issues.update({
+              ...context.repo,
+              issue_number: context.payload.issue.number,
+              state: 'closed'
+            });
