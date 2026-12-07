@@ -53,125 +53,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/TonyGuo30/TonyGuo30/output/pacman-contribution-graph-dark.svg" alt="Pac-Man eating my contribution graph" width="100%" />
   </picture>
 </p>
 
-<h3 align="left">🧊 Spin me:</h3>
+<h3 align="left">✍️ Guestbook:</h3>
 
-<sub>Drag to rotate, scroll to zoom.</sub>
+<p align="left">
+  <a href="https://github.com/TonyGuo30/TonyGuo30/issues/new?title=Guestbook&body=%3C%21--+Write+a+short+message+below+this+line%2C+then+click+%22Create%22.+--%3E%0A%0A"><img src="https://img.shields.io/badge/Sign_my_guestbook-21262D?logo=github&style=for-the-badge&labelColor=0D1117&color=21262D&logoColor=white" alt="Sign my guestbook" /></a>
+</p>
 
-```stl
-solid tony_guo_tg
-facet normal 1 0 0 outer loop vertex 4 0 1 vertex 4 2 1 vertex 4 2 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 4 0 1 vertex 4 2 7 vertex 4 0 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 6 0 7 vertex 6 2 7 vertex 6 2 8 endloop endfacet
-facet normal 1 0 0 outer loop vertex 6 0 7 vertex 6 2 8 vertex 6 0 8 endloop endfacet
-facet normal 1 0 0 outer loop vertex 8 0 2 vertex 8 2 2 vertex 8 2 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 8 0 2 vertex 8 2 7 vertex 8 0 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 11 0 1 vertex 11 2 1 vertex 11 2 2 endloop endfacet
-facet normal 1 0 0 outer loop vertex 11 0 1 vertex 11 2 2 vertex 11 0 2 endloop endfacet
-facet normal 1 0 0 outer loop vertex 11 0 7 vertex 11 2 7 vertex 11 2 8 endloop endfacet
-facet normal 1 0 0 outer loop vertex 11 0 7 vertex 11 2 8 vertex 11 0 8 endloop endfacet
-facet normal 1 0 0 outer loop vertex 12 0 2 vertex 12 2 2 vertex 12 2 5 endloop endfacet
-facet normal 1 0 0 outer loop vertex 12 0 2 vertex 12 2 5 vertex 12 0 5 endloop endfacet
-facet normal 1 0 0 outer loop vertex 12 0 6 vertex 12 2 6 vertex 12 2 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 12 0 6 vertex 12 2 7 vertex 12 0 7 endloop endfacet
-facet normal 1 0 0 outer loop vertex 13 -1 0 vertex 13 3 0 vertex 13 3 1 endloop endfacet
-facet normal 1 0 0 outer loop vertex 13 -1 0 vertex 13 3 1 vertex 13 -1 1 endloop endfacet
-facet normal -1 0 0 outer loop vertex 0 -1 0 vertex 0 -1 1 vertex 0 3 1 endloop endfacet
-facet normal -1 0 0 outer loop vertex 0 -1 0 vertex 0 3 1 vertex 0 3 0 endloop endfacet
-facet normal -1 0 0 outer loop vertex 1 0 7 vertex 1 0 8 vertex 1 2 8 endloop endfacet
-facet normal -1 0 0 outer loop vertex 1 0 7 vertex 1 2 8 vertex 1 2 7 endloop endfacet
-facet normal -1 0 0 outer loop vertex 3 0 1 vertex 3 0 7 vertex 3 2 7 endloop endfacet
-facet normal -1 0 0 outer loop vertex 3 0 1 vertex 3 2 7 vertex 3 2 1 endloop endfacet
-facet normal -1 0 0 outer loop vertex 7 0 2 vertex 7 0 7 vertex 7 2 7 endloop endfacet
-facet normal -1 0 0 outer loop vertex 7 0 2 vertex 7 2 7 vertex 7 2 2 endloop endfacet
-facet normal -1 0 0 outer loop vertex 8 0 1 vertex 8 0 2 vertex 8 2 2 endloop endfacet
-facet normal -1 0 0 outer loop vertex 8 0 1 vertex 8 2 2 vertex 8 2 1 endloop endfacet
-facet normal -1 0 0 outer loop vertex 8 0 7 vertex 8 0 8 vertex 8 2 8 endloop endfacet
-facet normal -1 0 0 outer loop vertex 8 0 7 vertex 8 2 8 vertex 8 2 7 endloop endfacet
-facet normal -1 0 0 outer loop vertex 9 0 4 vertex 9 0 5 vertex 9 2 5 endloop endfacet
-facet normal -1 0 0 outer loop vertex 9 0 4 vertex 9 2 5 vertex 9 2 4 endloop endfacet
-facet normal -1 0 0 outer loop vertex 11 0 2 vertex 11 0 4 vertex 11 2 4 endloop endfacet
-facet normal -1 0 0 outer loop vertex 11 0 2 vertex 11 2 4 vertex 11 2 2 endloop endfacet
-facet normal -1 0 0 outer loop vertex 11 0 6 vertex 11 0 7 vertex 11 2 7 endloop endfacet
-facet normal -1 0 0 outer loop vertex 11 0 6 vertex 11 2 7 vertex 11 2 6 endloop endfacet
-facet normal 0 1 0 outer loop vertex 1 2 7 vertex 1 2 8 vertex 6 2 8 endloop endfacet
-facet normal 0 1 0 outer loop vertex 1 2 7 vertex 6 2 8 vertex 6 2 7 endloop endfacet
-facet normal 0 1 0 outer loop vertex 3 2 1 vertex 3 2 7 vertex 4 2 7 endloop endfacet
-facet normal 0 1 0 outer loop vertex 3 2 1 vertex 4 2 7 vertex 4 2 1 endloop endfacet
-facet normal 0 1 0 outer loop vertex 7 2 2 vertex 7 2 7 vertex 8 2 7 endloop endfacet
-facet normal 0 1 0 outer loop vertex 7 2 2 vertex 8 2 7 vertex 8 2 2 endloop endfacet
-facet normal 0 1 0 outer loop vertex 8 2 1 vertex 8 2 2 vertex 11 2 2 endloop endfacet
-facet normal 0 1 0 outer loop vertex 8 2 1 vertex 11 2 2 vertex 11 2 1 endloop endfacet
-facet normal 0 1 0 outer loop vertex 8 2 7 vertex 8 2 8 vertex 11 2 8 endloop endfacet
-facet normal 0 1 0 outer loop vertex 8 2 7 vertex 11 2 8 vertex 11 2 7 endloop endfacet
-facet normal 0 1 0 outer loop vertex 9 2 4 vertex 9 2 5 vertex 12 2 5 endloop endfacet
-facet normal 0 1 0 outer loop vertex 9 2 4 vertex 12 2 5 vertex 12 2 4 endloop endfacet
-facet normal 0 1 0 outer loop vertex 11 2 2 vertex 11 2 4 vertex 12 2 4 endloop endfacet
-facet normal 0 1 0 outer loop vertex 11 2 2 vertex 12 2 4 vertex 12 2 2 endloop endfacet
-facet normal 0 1 0 outer loop vertex 11 2 6 vertex 11 2 7 vertex 12 2 7 endloop endfacet
-facet normal 0 1 0 outer loop vertex 11 2 6 vertex 12 2 7 vertex 12 2 6 endloop endfacet
-facet normal 0 1 0 outer loop vertex 0 3 0 vertex 0 3 1 vertex 13 3 1 endloop endfacet
-facet normal 0 1 0 outer loop vertex 0 3 0 vertex 13 3 1 vertex 13 3 0 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 0 -1 0 vertex 13 -1 0 vertex 13 -1 1 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 0 -1 0 vertex 13 -1 1 vertex 0 -1 1 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 1 0 7 vertex 6 0 7 vertex 6 0 8 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 1 0 7 vertex 6 0 8 vertex 1 0 8 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 3 0 1 vertex 4 0 1 vertex 4 0 7 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 3 0 1 vertex 4 0 7 vertex 3 0 7 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 7 0 2 vertex 8 0 2 vertex 8 0 7 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 7 0 2 vertex 8 0 7 vertex 7 0 7 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 8 0 1 vertex 11 0 1 vertex 11 0 2 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 8 0 1 vertex 11 0 2 vertex 8 0 2 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 8 0 7 vertex 11 0 7 vertex 11 0 8 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 8 0 7 vertex 11 0 8 vertex 8 0 8 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 9 0 4 vertex 12 0 4 vertex 12 0 5 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 9 0 4 vertex 12 0 5 vertex 9 0 5 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 11 0 2 vertex 12 0 2 vertex 12 0 4 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 11 0 2 vertex 12 0 4 vertex 11 0 4 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 11 0 6 vertex 12 0 6 vertex 12 0 7 endloop endfacet
-facet normal 0 -1 0 outer loop vertex 11 0 6 vertex 12 0 7 vertex 11 0 7 endloop endfacet
-facet normal 0 0 1 outer loop vertex 0 -1 1 vertex 3 -1 1 vertex 3 3 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 0 -1 1 vertex 3 3 1 vertex 0 3 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 3 -1 1 vertex 13 -1 1 vertex 13 0 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 3 -1 1 vertex 13 0 1 vertex 3 0 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 3 2 1 vertex 13 2 1 vertex 13 3 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 3 2 1 vertex 13 3 1 vertex 3 3 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 4 0 1 vertex 8 0 1 vertex 8 2 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 4 0 1 vertex 8 2 1 vertex 4 2 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 11 0 1 vertex 13 0 1 vertex 13 2 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 11 0 1 vertex 13 2 1 vertex 11 2 1 endloop endfacet
-facet normal 0 0 1 outer loop vertex 8 0 2 vertex 11 0 2 vertex 11 2 2 endloop endfacet
-facet normal 0 0 1 outer loop vertex 8 0 2 vertex 11 2 2 vertex 8 2 2 endloop endfacet
-facet normal 0 0 1 outer loop vertex 9 0 5 vertex 12 0 5 vertex 12 2 5 endloop endfacet
-facet normal 0 0 1 outer loop vertex 9 0 5 vertex 12 2 5 vertex 9 2 5 endloop endfacet
-facet normal 0 0 1 outer loop vertex 7 0 7 vertex 8 0 7 vertex 8 2 7 endloop endfacet
-facet normal 0 0 1 outer loop vertex 7 0 7 vertex 8 2 7 vertex 7 2 7 endloop endfacet
-facet normal 0 0 1 outer loop vertex 11 0 7 vertex 12 0 7 vertex 12 2 7 endloop endfacet
-facet normal 0 0 1 outer loop vertex 11 0 7 vertex 12 2 7 vertex 11 2 7 endloop endfacet
-facet normal 0 0 1 outer loop vertex 1 0 8 vertex 6 0 8 vertex 6 2 8 endloop endfacet
-facet normal 0 0 1 outer loop vertex 1 0 8 vertex 6 2 8 vertex 1 2 8 endloop endfacet
-facet normal 0 0 1 outer loop vertex 8 0 8 vertex 11 0 8 vertex 11 2 8 endloop endfacet
-facet normal 0 0 1 outer loop vertex 8 0 8 vertex 11 2 8 vertex 8 2 8 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 0 -1 0 vertex 0 3 0 vertex 13 3 0 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 0 -1 0 vertex 13 3 0 vertex 13 -1 0 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 7 0 2 vertex 7 2 2 vertex 8 2 2 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 7 0 2 vertex 8 2 2 vertex 8 0 2 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 11 0 2 vertex 11 2 2 vertex 12 2 2 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 11 0 2 vertex 12 2 2 vertex 12 0 2 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 9 0 4 vertex 9 2 4 vertex 11 2 4 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 9 0 4 vertex 11 2 4 vertex 11 0 4 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 11 0 6 vertex 11 2 6 vertex 12 2 6 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 11 0 6 vertex 12 2 6 vertex 12 0 6 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 1 0 7 vertex 1 2 7 vertex 3 2 7 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 1 0 7 vertex 3 2 7 vertex 3 0 7 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 4 0 7 vertex 4 2 7 vertex 6 2 7 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 4 0 7 vertex 6 2 7 vertex 6 0 7 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 8 0 7 vertex 8 2 7 vertex 11 2 7 endloop endfacet
-facet normal 0 0 -1 outer loop vertex 8 0 7 vertex 11 2 7 vertex 11 0 7 endloop endfacet
-endsolid tony_guo_tg
-```
+<!--GUESTBOOK:START-->
+_No signatures yet. Be the first!_
+<!--GUESTBOOK:END-->
